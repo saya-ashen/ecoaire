@@ -1,0 +1,153 @@
+/* Records and provenance */
+.records > .eyebrow {
+  padding-top: 1rem;
+}
+.records h1 {
+  margin-block: 1.2rem 1.65rem;
+}
+.records > p {
+  font-size: 1.1rem;
+  color: var(--color-muted-foreground);
+}
+.audit,
+.spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(19rem, 1fr);
+}
+.audit {
+  margin-top: 3.1rem;
+  border-top: 2px solid;
+  border-bottom: 1px solid;
+}
+.recount {
+  padding: 1.75rem 3rem 1rem 1.25rem;
+}
+.count {
+  display: flex;
+  gap: 0.4rem 1.5rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+.count strong {
+  font-size: 2.85rem;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  color: var(--color-foreground);
+}
+.recount fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  position: relative;
+  margin-top: 5.35rem;
+  min-width: 0;
+}
+.recount fieldset:before,
+.recount fieldset:after {
+  position: absolute;
+  content: '';
+  left: 1.5rem;
+  border-left: 2px solid var(--color-primary);
+  bottom: 100%;
+  height: 3.95rem;
+}
+.recount fieldset:after {
+  height: 2.2rem;
+  width: 55%;
+  border: solid var(--color-primary);
+  border-width: 2px 2px 0 0;
+}
+.recount label {
+  border-top: 4px solid;
+  padding-block: 1.2rem 2.2rem;
+}
+.recount label:has(:checked) .branch strong:before {
+  content: '✓ ';
+  color: var(--color-primary);
+}
+.recount label:has(:checked),
+.recount label:has(:checked) .count strong {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.branch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  color: var(--color-foreground);
+  font-size: 1.28rem;
+}
+.branch code {
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+.recount label > span:last-child {
+  display: block;
+  margin-top: 1.5rem;
+  color: var(--color-foreground);
+}
+.recount h3 {
+  border-top: 1px solid var(--color-border);
+  padding-top: 1.5rem;
+  font-size: 1.55rem;
+}
+.recount > p {
+  margin: 1rem 0 0.5rem;
+  max-width: 63ch;
+  font-size: 1.05rem;
+}
+.locators {
+  background: var(--color-muted);
+  padding: 2rem;
+  border-left: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+}
+.locators > div {
+  padding-block: 1.65rem;
+  border-bottom: 1px solid var(--color-border);
+  font: 0.91rem/1.7 var(--font-mono);
+}
+.locators .reference {
+  display: flex;
+  justify-content: space-between;
+  min-height: 2rem;
+}
+.locators .reference:first-child {
+  font: 600 1.2rem/1.3 var(--font-sans);
+  margin-bottom: 0.8rem;
+}
+.locators .reference:not(:first-child) {
+  font-weight: 400;
+}
+.locators .action {
+  margin-top: 1rem;
+}
+.sources {
+  margin-top: 3rem;
+}
+.spread {
+  gap: var(--gutter);
+}
+.paper,
+.example {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 0.6rem;
+}
+.paper p {
+  max-width: 65ch;
+}
+.example {
+  margin-top: 1rem;
+}
+.example dt {
+  font-weight: 650;
+}
+footer {
+  text-align: right;
+  margin-top: 2rem;
+}
