@@ -106,6 +106,12 @@ The record check starts with the archived 965 introductions, filters events and 
 
 </details>
 
+## License
+
+Kinship’s original code is available under the [MIT License](LICENSE). The [Tabs component](src/components/ui/tabs.tsx) is adapted from [shadcn/ui](https://github.com/shadcn-ui/ui) (Copyright (c) 2023 shadcn, MIT).
+
+The license does not extend to third-party publications, research data or figures. See [Publications and sources](#publications-and-sources) for the original materials.
+
 ## AI Usage Disclosure
 
 - **Tool and model:** Pi coding agent with a GPT model.
