@@ -6,10 +6,12 @@
   "scripts": {
     "dev": "vite",
     "test": "bun test",
+    "test:browser": "node tests/browser.mjs",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tests/tsconfig.json",
-    "format:check": "prettier --check src data/*.ts tests/*.ts vite.config.ts",
+    "format:check": "prettier --check src data/*.ts tests/*.ts tests/*.mjs vite.config.ts",
     "test:python": "python3 -B -m unittest discover -s tests -p 'test_*.py'",
     "build": "bun run typecheck && vite build",
+    "check": "bun run format:check && bun test && bun run test:python && bun run build && bun run test:browser",
     "preview": "vite preview"
   },
   "prettier": {
