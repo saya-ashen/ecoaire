@@ -1,0 +1,14 @@
+# Private recruitment correspondence, task and planning notes
+/info/
+/node_modules/
+/dist/
+/.playwright-cli/
+/tmp-compare/
+/docs/ecoaire-atlas-concept.figcraft
+
+# Local authoring tools and downloaded replication inputs
+/.pi/
+/.impeccable/
+/PRODUCT.md
+/kinship-check.*/
+__pycache__/
