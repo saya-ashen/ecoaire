@@ -1,0 +1,59 @@
+/* Native modal evidence notes */
+dialog {
+  margin: auto;
+  background: white;
+  color: inherit;
+  width: min(38rem, 100% - 2rem);
+  max-height: 88dvh;
+  overscroll-behavior: contain;
+  padding: 0 1.65rem 2rem;
+  border-top: 4px solid var(--color-primary);
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(17 31 52 / 0.45);
+}
+.trace-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: white;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 1.5rem;
+}
+dialog h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+dialog h4 {
+  margin: 1.4rem 0 0.6rem;
+}
+dialog p {
+  margin-bottom: 0.8rem;
+}
+dialog > .reference {
+  display: flex;
+  width: fit-content;
+}
+.stat {
+  background: var(--color-muted);
+  padding: 1rem;
+  font-family: var(--font-mono);
+}
+.judgments > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  padding-block: 0.7rem;
+}
+.judgments dd {
+  text-align: right;
+  font-weight: 600;
+}
