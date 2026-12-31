@@ -164,14 +164,15 @@ nav,
   font-weight: 780;
   letter-spacing: -0.061em;
   line-height: 1;
-  gap: 0.21em;
 }
-.brand:after {
-  content: '';
-  width: 0.32em;
-  height: 0.68em;
-  background: var(--color-primary);
-  margin-top: 0.07em;
+.brand svg {
+  width: 1cap;
+  height: 1cap;
+  margin-inline-end: -0.03em;
+  color: var(--color-primary);
+}
+.brand span {
+  text-box: trim-both cap alphabetic;
 }
 .descriptor {
   font: italic 1.5rem var(--font-serif);

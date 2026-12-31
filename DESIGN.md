@@ -6,7 +6,7 @@
 
 Keep the publication masthead and the analysis workspace distinct. Readers choose a study on the left, inspect its figure in the center and read the result on the right. They should never have to follow a diagram to switch papers.
 
-- **Masthead:** a heavy navy rule above the uppercase KINSHIP wordmark and its blue vertical mark. Set *Freshwater ecology* in italic serif. Right-align Explorer, Compare studies and Source notes above a fine rule. Underline the active destination in blue.
+- **Masthead:** a heavy navy rule above the uppercase KINSHIP wordmark. Use the favicon’s K in blue with a white eye, aligned to the cap height of the navy letters that follow. Set *Freshwater ecology* in italic serif. Right-align Explorer, Compare studies and Source notes above a fine rule. Underline the active destination in blue.
 - **Study rail:** keep all three studies in a stable order. Make the entire row, including the arrow and sample description, one target. Mark selection with a blue left edge, pale blue fill and bold citation. Place the direct-test filter directly beneath the list, followed by Darwin’s prediction and the shared-records note.
 - **Workspace:** lead with the research subject, citation and sample. A small blue engraved fish may occupy the right margin of the heading. Keep the measure selector directly above the chart. The chart is for examining evidence, not primary navigation.
 - **Result panel:** use a pale surface with a blue top rule. Identify the figure, selected distance and units before reporting estimates. Separate the interpretation from the numbers. Link directly to the published figure; the shared-records note leads to the sample check instead.

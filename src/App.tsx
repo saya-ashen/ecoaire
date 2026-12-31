@@ -64,7 +64,11 @@ export default function App() {
       </a>
       <header className="masthead">
         <a className="brand" aria-label="Kinship explorer" href="#studies">
-          Kinship
+          <svg aria-hidden="true" viewBox="0 0 12 12" fill="currentColor">
+            <path d="M0 0H3V5H3.75L8.25 0H12L6.7 6L12 12H8.25L3.75 7H3V12H0Z" />
+            <circle cx="6.32" cy="4.16" r="0.83" fill="white" />
+          </svg>
+          <span>inship</span>
         </a>
         <span className="descriptor">Freshwater ecology</span>
         <nav aria-label="Main">
