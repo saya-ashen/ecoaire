@@ -1,0 +1,688 @@
+@media (width >= 76rem) {
+  .masthead {
+    min-height: clamp(3.375rem, 7dvh, 5.25rem);
+  }
+  .brand {
+    font-size: clamp(2.375rem, 4.8dvh, 3.25rem);
+  }
+  .page {
+    padding-block: clamp(0.625rem, 2dvh, 1.25rem);
+  }
+  .conditional .inspector {
+    --panel-gap: clamp(1rem, 5dvh - 1rem, 3.75rem);
+  }
+}
+@media (width >= 76rem) and (height < 52rem) {
+  .workbench {
+    --space: 0.875rem;
+    --body: 1rem;
+  }
+  .context > p,
+  .model-note {
+    display: none;
+  }
+  .context > strong {
+    font-size: 1.125rem;
+  }
+  .inspector {
+    --panel-gap: 0.75rem;
+    padding: 1rem 1.125rem;
+  }
+  .conditional .inspector {
+    --panel-gap: 0.8rem;
+  }
+  .inspector h2 {
+    margin-bottom: 0.4em;
+  }
+  .inspector dd {
+    margin-top: 0.1rem;
+  }
+  .inspector-actions {
+    gap: 0;
+  }
+  .subject h1 {
+    font-size: clamp(1.94rem, 2.6vw, 2.5rem);
+  }
+  .subject {
+    padding-bottom: 0.65rem;
+  }
+  .subject p {
+    margin-top: 0.2rem;
+    font-size: 1rem;
+  }
+  .rail [role='tab'] {
+    gap: 0 0.2rem;
+    line-height: 1.22;
+  }
+  .rail [role='tab'] small {
+    line-height: 1.23;
+  }
+  .rail > .eyebrow {
+    padding-block: 0.6rem;
+  }
+  .shared {
+    margin-top: 1rem;
+  }
+  .estimate {
+    min-height: clamp(2rem, 5dvh, 2.55rem);
+  }
+  .regional :is(th, td) {
+    padding-block: 0.32rem;
+  }
+  .legend .eyebrow {
+    display: none;
+  }
+  .legend {
+    justify-content: space-between;
+  }
+  .legend span:last-child {
+    margin: 0;
+  }
+  .model summary,
+  .model > button {
+    font-size: 0.94rem;
+  }
+}
+@media (width >= 76rem) and (height < 44rem) {
+  .workbench {
+    --space: 0.65rem;
+    --body: 0.9375rem;
+  }
+  .inspector,
+  .conditional .inspector {
+    --panel-gap: 0.55rem;
+    line-height: 1.32;
+    padding-block: 0.625rem;
+  }
+  .inspector dd {
+    font-size: 1.82em;
+  }
+  .inspector-actions .action {
+    min-height: 2.2rem;
+  }
+  .reading h3 {
+    margin-bottom: 0.25em;
+  }
+  .inspector .eyebrow {
+    margin-bottom: 0;
+  }
+  .inspector div > .qualification {
+    margin-top: 0.3em;
+  }
+  .rail [role='tab'] {
+    min-height: 4rem;
+  }
+  .context > strong {
+    margin-block: 0.45rem;
+  }
+  .shared {
+    margin-top: 0.65rem;
+  }
+  .shared p {
+    margin-top: 0.4rem;
+  }
+  .subject p {
+    font-size: 0.96rem;
+  }
+  .intervals {
+    margin-bottom: 2.15rem;
+  }
+}
+@container study (width < 58rem) {
+  .subject img {
+    width: 22%;
+    margin-top: 0.65rem;
+  }
+  .analysis {
+    display: flex;
+    flex-direction: column;
+  }
+  .inspector {
+    width: 100%;
+    margin-top: 1.75rem;
+  }
+  .inspector dl {
+    grid-template-columns: 1fr 1fr;
+  }
+  .inspector .primary {
+    max-width: 21rem;
+  }
+  .inspector {
+    --panel-gap: 1.15rem;
+  }
+  .inspector .reading {
+    max-width: 64ch;
+  }
+  .plot {
+    height: clamp(15rem, 40cqi, 22rem);
+  }
+  .model .choices {
+    max-width: 100%;
+  }
+  .inspector dd {
+    gap: 0.25em;
+  }
+}
+@container study (width < 49rem) {
+  .subject img {
+    display: none;
+  }
+  .subject p {
+    font-size: 1rem;
+  }
+  .subject p span + span:before {
+    margin-inline: 0.7rem;
+  }
+  .inspector dt span {
+    display: none;
+  }
+  .intervals {
+    --value: 11rem;
+    font-size: 0.86rem;
+  }
+}
+@container chart (width < 41rem) {
+  .visuals .plot-heading .choices {
+    width: 100%;
+  }
+  .visuals .plot-heading h2 {
+    font-size: 1.35rem;
+  }
+  .plate {
+    grid-template-columns: 1fr;
+  }
+  .plate .choices {
+    width: 100%;
+  }
+  .regional .sample {
+    display: block;
+    margin: 0;
+  }
+  .legend {
+    justify-content: space-between;
+  }
+  .legend .eyebrow,
+  .legend span:last-child {
+    margin: 0;
+  }
+  .legend .eyebrow {
+    display: none;
+  }
+}
+@container chart (width < 31rem) {
+  .conditional .visuals .plot-heading h2 {
+    display: none;
+  }
+  .legend {
+    font-size: 0.8125rem;
+    gap: 0.2rem;
+  }
+  .legend .low,
+  .legend .high {
+    gap: 0.5rem;
+  }
+  .graph {
+    margin: 1.35rem 1rem 0 2.4rem;
+    font-size: 0.83rem;
+  }
+  .y-title {
+    margin-left: -2.1rem;
+    margin-bottom: 1.4rem;
+  }
+  .plot {
+    height: clamp(12.375rem, 56cqi, 16rem);
+    font-size: 0.75rem;
+  }
+  .intermediate,
+  .end-label,
+  .x-title span,
+  .x-tick[data-end='false'] span {
+    display: none;
+  }
+  .guide span {
+    font-size: 0.8rem;
+    padding-inline: 0.6rem;
+  }
+  .x-title {
+    margin-top: 2.4rem;
+  }
+}
+@container chart (width < 21rem) {
+  .legend .low:before,
+  .legend .high:before {
+    width: 1.25rem;
+  }
+  .legend .low:after,
+  .legend .high:after {
+    left: 0.4rem;
+  }
+  .legend {
+    font-size: 0.75rem;
+  }
+}
+@container study (width < 32rem) {
+  .subject {
+    border: none;
+    min-height: 0;
+    padding: 0;
+    margin-bottom: 1.65rem;
+  }
+  .subject h1 {
+    margin-top: 0;
+    max-width: 18rem;
+    line-height: 1.2;
+    text-wrap: initial;
+  }
+  .subject p {
+    margin-top: 0.95rem;
+  }
+  .subject p span:first-child,
+  .subject p span:nth-child(2):before {
+    display: none;
+  }
+  .subject p span:nth-child(3):before {
+    content: 'across';
+    margin-inline: 0.28rem;
+  }
+  .subject p span:nth-child(3) {
+    white-space: nowrap;
+  }
+  .choices label {
+    padding: 0.5rem 0.6rem;
+    min-height: 2.875rem;
+  }
+  .inspector {
+    background: none;
+    border-top: 1px solid var(--color-border);
+    padding: 1.25rem 0 0;
+    margin-top: 1.85rem;
+  }
+  .inspector > .eyebrow,
+  .conditional .reading h3 {
+    display: none;
+  }
+  .inspector h2 {
+    font: 700 0.875rem/1.4 var(--font-mono);
+    margin: 0;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+    letter-spacing: 0;
+  }
+  .inspector dl {
+    border: none;
+    gap: 1rem;
+    padding: 1.1rem 0 2rem;
+  }
+  .inspector dl > div {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.65rem;
+  }
+  .inspector dd {
+    font-size: 1.7rem;
+  }
+  .model {
+    display: block;
+  }
+  .specimens {
+    padding-left: 4.35rem;
+  }
+  .inspector .primary {
+    max-width: none;
+  }
+  .interaction {
+    display: flex;
+    gap: 0.5rem 1rem;
+    font-size: 0.95rem;
+  }
+  .interaction strong {
+    margin: 0;
+  }
+  .model .choices {
+    width: 100%;
+  }
+  .model .choices label {
+    padding-inline: 0.25rem;
+  }
+  .regional table,
+  .model table {
+    font-size: clamp(0.72rem, 3.65cqi, 0.9375rem);
+    letter-spacing: -0.035em;
+  }
+  td,
+  th {
+    padding-inline: 0.1rem;
+  }
+  .intervals {
+    --term: 0px;
+    --value: 0px;
+    margin-inline: 0.95rem;
+  }
+  .estimate {
+    grid-template-columns: auto 1fr;
+    row-gap: 1rem;
+    padding-block: 0.9rem 1.35rem;
+  }
+  .estimate > span,
+  .estimate strong {
+    background: white;
+    position: relative;
+    padding-block: 0.2rem;
+  }
+  .interval {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .coefficients .choices {
+    width: 100%;
+    max-width: 100%;
+  }
+  .specimens :is(span, strong) {
+    font-size: 0.75rem;
+  }
+}
+@media (max-width: 75rem) {
+  nav {
+    padding-right: 1rem;
+    gap: 2.4rem;
+  }
+  .recount {
+    padding-inline: 0 1.5rem;
+  }
+  .recount fieldset {
+    gap: 5%;
+  }
+  .recount fieldset:after {
+    width: 52.5%;
+  }
+  .count {
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+  }
+  .locators {
+    padding: 1.5rem;
+  }
+  .cell {
+    font-size: 1rem;
+    padding: 0.85rem;
+    gap: 0.3rem;
+  }
+  .matrix .paper-heading {
+    padding-inline: 0.85rem;
+  }
+  .paper-heading h2 .reference {
+    font-size: 1.25rem;
+  }
+}
+@media (max-width: 62rem) {
+  .descriptor {
+    display: none;
+  }
+  .brand {
+    font-size: 2.5rem;
+  }
+  .workbench {
+    --rail: 12rem;
+  }
+  .rail [role='tab'] strong {
+    font-size: 1rem;
+  }
+  .comparison,
+  .records,
+  .sources {
+    padding-inline: 0;
+  }
+  .audit,
+  .spread {
+    display: block;
+  }
+  .recount {
+    padding-right: 0;
+  }
+  .spread > div {
+    margin-top: 2rem;
+  }
+  .matrix,
+  .interpretation {
+    --labels: 8.5rem;
+  }
+  .row-headings > * {
+    padding: 0.6rem;
+    font-size: 1rem;
+  }
+  .cell {
+    display: block;
+    font-size: 0.94rem;
+  }
+  .cell svg {
+    display: none;
+  }
+  .paper-heading h2 .reference {
+    font-size: 1.1rem;
+    gap: 0.15rem;
+  }
+  .paper-heading p {
+    font-size: 0.85rem;
+  }
+  .interpretation h2 {
+    padding-inline: 0;
+    font-size: 1.15rem;
+  }
+}
+@media (max-width: 48rem) {
+  .page {
+    padding: 0.625rem 1.25rem 2rem;
+  }
+  .workbench {
+    --space: 1rem;
+  }
+  .subject {
+    margin-bottom: 1rem;
+  }
+  .subject p {
+    margin-top: 0.6rem;
+  }
+  .direct-filter {
+    font-size: 0.875rem;
+    padding-block: 0.3rem;
+    margin-bottom: 0.875rem;
+  }
+  .masthead {
+    min-height: 3.625rem;
+    border-top-width: 4px;
+    gap: 0.5rem;
+  }
+  .brand {
+    font-size: 2.0625rem;
+  }
+  nav {
+    gap: clamp(0.85rem, 7.5vw, 2rem);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  nav a:first-child,
+  nav span,
+  .rail,
+  .matrix .row-headings,
+  .subject img,
+  .subject p span:first-child,
+  .subject p span:nth-child(2):before {
+    display: none;
+  }
+  nav .compact {
+    display: inline;
+  }
+  #content {
+    margin-top: 0.82rem;
+  }
+  .workbench,
+  .matrix,
+  .matrix article,
+  .interpretation {
+    display: block;
+  }
+  .mobile-prediction {
+    display: block;
+    margin-bottom: 0.625rem;
+    font-size: 0.9375rem;
+    text-wrap: pretty;
+  }
+  .mobile-picker {
+    display: flex;
+    color: var(--color-primary);
+    align-items: center;
+    gap: clamp(0.5rem, 6vw, 2.5rem);
+    font-size: 0.8125rem;
+    margin-bottom: 0.25rem;
+  }
+  .mobile-picker select {
+    appearance: auto;
+    border: 0;
+    padding: 0;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .context {
+    margin-top: 2rem;
+    border-top: 1px solid;
+    padding-top: 1.2rem;
+  }
+  .context > p,
+  .shared p {
+    max-width: none;
+  }
+  .context > strong {
+    margin-block: 0.7rem;
+  }
+  .shared {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+  }
+  .section-heading h1 {
+    font-size: 1.9rem;
+  }
+  .compare-tools {
+    margin-bottom: 1rem;
+    font-size: 0.96rem;
+  }
+  .compare-tools select,
+  .section-heading .primary {
+    width: 100%;
+  }
+  .matrix article {
+    border: 0;
+  }
+  .matrix article + article {
+    border-top: 1px solid;
+  }
+  .matrix .paper-heading {
+    padding: 0.5rem 0.85rem 0.95rem;
+  }
+  .paper-heading h2 .reference {
+    font-size: 1.3rem;
+  }
+  .note {
+    padding-top: 0.85rem;
+  }
+  .mobile-label {
+    display: block;
+    font-weight: 650;
+    color: var(--color-primary);
+  }
+  .cell {
+    display: flex;
+    padding: 0.35rem 0 0.95rem;
+    gap: 1rem;
+    font-size: 1rem;
+  }
+  .cell svg {
+    display: block;
+    opacity: 1;
+  }
+  .interpretation > div {
+    padding: 0;
+  }
+  .interpretation .choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .hint {
+    margin-block: 1rem;
+  }
+  .records h1 {
+    margin-block: 1rem;
+  }
+  .records > p {
+    font-size: 1rem;
+  }
+  .audit {
+    margin-top: 1.5rem;
+  }
+  .recount {
+    padding-top: 1rem;
+  }
+  .recount fieldset {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    margin-top: 1.65rem;
+  }
+  .recount fieldset:before,
+  .recount fieldset:after {
+    display: none;
+  }
+  .recount label {
+    padding-block: 1rem 1.5rem;
+  }
+  .recount label > span:last-child {
+    margin-top: 0.8rem;
+    font-size: 0.9375rem;
+  }
+  .branch {
+    font-size: 1.1rem;
+  }
+  .count {
+    margin-top: 1rem;
+  }
+  .count strong {
+    font-size: 2rem;
+  }
+  .locators {
+    border: 0;
+    padding: 1rem;
+  }
+  dialog {
+    padding-inline: 1rem;
+  }
+}
+@media (max-width: 23.5rem) {
+  .page {
+    padding-inline: 1rem;
+  }
+  .brand {
+    font-size: 1.75rem;
+  }
+  nav {
+    padding: 0;
+    gap: 1rem;
+    font-size: 0.875rem;
+  }
+  .mobile-picker {
+    gap: 0.55rem;
+    font-size: 0.75rem;
+  }
+}
+@media (forced-colors: active) {
+  .choices label:has(:checked),
+  .rail [aria-selected='true'],
+  .recount label:has(:checked) {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+  .marker,
+  .interval span,
+  .interval i {
+    background: CanvasText;
+  }
+}

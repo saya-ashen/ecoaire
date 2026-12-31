@@ -1,0 +1,208 @@
+/* A single panel spans the rail and the context note. Its figure can resize independently. */
+.workbench {
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  --space: clamp(0.75rem, 2.8dvh - 0.25rem, 2rem);
+  --body: clamp(1rem, 0.75rem + 0.26vw, 1.1875rem);
+  grid-template-rows: auto auto 1fr;
+  column-gap: var(--gutter);
+  font-size: var(--body);
+}
+.workbench [role='tabpanel'] {
+  grid-area: 1 / 2 / 4 / 3;
+  min-width: 0;
+  container: study / inline-size;
+}
+.workbench [role='tabpanel'][hidden] {
+  display: none;
+}
+.rail {
+  border-top: 1px solid;
+}
+.rail > .eyebrow {
+  padding-block: clamp(0.6rem, 1.8dvh, 1.25rem);
+  word-spacing: 0.12em;
+}
+.rail [role='tablist'] {
+  color: var(--color-foreground);
+  display: flex;
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  border-top: 1px solid var(--color-border);
+}
+.rail [role='tab'] {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  flex: auto;
+  align-content: center;
+  text-align: left;
+  gap: 0.2rem 0.4rem;
+  min-height: clamp(4.3rem, 10.3dvh, 7.75rem);
+  height: auto;
+  white-space: normal;
+  color: inherit;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0.35rem 0.5rem 0.35rem 0;
+  font-size: 0.94em;
+  line-height: 1.35;
+  font-weight: 400;
+  transition: none;
+}
+.rail [role='tab']::after {
+  /* The study rail uses a leading rule instead of the stock trailing tab indicator. */
+  content: none;
+}
+.rail [role='tab'] strong {
+  font-size: 1.2em;
+}
+.rail [role='tab'] svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke-width: 1.65;
+}
+.rail [role='tab'] small {
+  grid-column: 1;
+  font: 0.875em/1.35 var(--font-mono);
+}
+.rail [role='tab'] small,
+.rail [role='tab'] svg,
+.subject p,
+.context > p,
+.graph .y-tick,
+.x-tick,
+figcaption,
+.model p,
+.compare-tools p,
+.paper-heading p,
+.hint,
+.forest p,
+.paper span,
+.count,
+.inspector dt,
+.qualification {
+  color: var(--color-muted-foreground);
+}
+.rail [role='tab']:hover {
+  background: var(--color-muted);
+}
+.rail [aria-selected='true']:not(:disabled) {
+  background: var(--color-selected);
+  color: var(--color-foreground);
+}
+.rail [aria-selected='true']:before {
+  content: '';
+  position: absolute;
+  inset: -1px 100% 0 -0.875rem;
+  background: var(--color-selected);
+  border-left: 5px solid var(--color-primary);
+}
+.rail [aria-selected='true'] :is(strong, svg) {
+  color: var(--color-primary);
+}
+.rail [role='tab']:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 1px;
+}
+.context {
+  grid-column: 1;
+  font-size: 0.94em;
+  padding-top: var(--space);
+}
+.context > strong {
+  display: block;
+  margin-block: 0.7rem var(--space);
+  font-size: 1.25em;
+  line-height: 1.35;
+  letter-spacing: -0.027em;
+  max-width: 24ch;
+}
+.context > p {
+  max-width: 25ch;
+}
+.shared {
+  margin-top: clamp(1rem, 6dvh - 1.5rem, 4rem);
+  padding-top: var(--space);
+  border-top: 1px solid var(--color-border);
+}
+.shared h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: inherit;
+}
+.shared h2:before {
+  content: '';
+  width: 0.75rem;
+  height: 0.75rem;
+  background: var(--color-annotation);
+}
+.shared p {
+  margin-block: 0.65rem 0;
+  max-width: 25ch;
+}
+.shared a {
+  width: 100%;
+  justify-content: space-between;
+  padding-right: 0.5rem;
+}
+.direct-filter {
+  gap: 0.65rem;
+  font-weight: 600;
+  grid-column: 1;
+  border-bottom: 1px solid var(--color-border);
+  min-height: 2.75rem;
+  padding-block: 0.8em;
+  font-size: 0.94em;
+}
+.direct-filter input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.filter-state {
+  background: var(--color-wash);
+  padding: 0.3rem 1rem;
+  margin-bottom: 1rem;
+}
+.subject {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space);
+  padding-bottom: clamp(0.65rem, 1.6dvh, 1.75rem);
+}
+.subject h1 {
+  font-size: clamp(1.94rem, 0.8rem + 2.45cqi, 3rem);
+  letter-spacing: -0.04em;
+}
+.subject img {
+  width: min(27%, 37dvh);
+  flex: none;
+}
+.subject p {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 0.32em;
+  font-size: 1.05em;
+}
+.subject p span + span:before {
+  content: '/';
+  margin-inline: 1.2rem;
+}
+.plot-heading,
+.section-heading,
+.compare-tools {
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.plot-heading .choices {
+  width: min(100%, 19.75rem);
+}
