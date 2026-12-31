@@ -65,9 +65,11 @@ bun install --frozen-lockfile
 bun run dev
 ```
 
-For a production preview, run `bun run build` followed by `bun run preview`. The static site bundles the data, fonts and illustrations. [Pages deployment](.github/workflows/deploy.yml) is manual.
+For a production preview, run `bun run build` followed by `bun run preview`. The static site bundles the data, fonts and illustrations.
 
-`bun run check` runs the [CI checks](.github/workflows/check.yml): formatting, evidence and extraction tests, type checking, a production build and browser tests. It also requires Node.js 22, Python 3 and Chrome. Set `CHROME_PATH` for a nonstandard installation.
+`bun run check` runs formatting, evidence and extraction tests, type checking, a production build and browser tests. It also requires Node.js 22, Python 3 and Chrome. Set `CHROME_PATH` for a nonstandard installation.
+
+[GitHub Actions](.github/workflows/deploy.yml) runs these checks on pushes and pull requests. On `main`, a successful push or manual run deploys the tested `dist/` to GitHub Pages. Pull requests never deploy.
 
 ## Code and data
 
